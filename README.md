@@ -1,0 +1,1 @@
+A personalized F1 2026 race dashboard for S KISHAN featuring live countdowns, driver/constructor standings, season calendar, and paddock news themed in McLaren orange with Ferrari and Red Bull highlights.
